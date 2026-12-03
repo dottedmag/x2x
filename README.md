@@ -45,6 +45,14 @@ If you want the simple solution, there is also a package in the [AUR](https://au
 4. `./configure`
 5. `make && sudo make install`
 
+### Building on SLES/openSUSE
+
+1. `git clone https://github.com/dottedmag/x2x && cd x2x`
+2. `./bootstrap.sh`
+3. `sudo zypper install -y libXext-devel libXtst-devel`
+4. `./configure`
+5. `make && sudo make install`
+
 ### Building on Debian or Debian-Derivative like Ubuntu
 
 1. `git clone https://github.com/dottedmag/x2x && cd x2x`
